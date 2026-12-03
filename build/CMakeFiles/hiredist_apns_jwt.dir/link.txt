@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhiredist_apns_jwt.a CMakeFiles/hiredist_apns_jwt.dir/src/apns_jwt.cpp.o
+/usr/bin/ranlib libhiredist_apns_jwt.a

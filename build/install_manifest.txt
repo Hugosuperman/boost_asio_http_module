@@ -1,0 +1,12 @@
+/tmp/apns_dist4/bin/apns_demo
+/tmp/apns_dist4/lib/libnghttp2.14.dylib
+/tmp/apns_dist4/licenses/COPYING
+/tmp/apns_dist4/lib/libhiredist_beast_http.a
+/tmp/apns_dist4/lib/libhiredist_http_transport.a
+/tmp/apns_dist4/lib/libhiredist_apns_jwt.a
+/tmp/apns_dist4/lib/libhiredist_apns.a
+/tmp/apns_dist4/include/hiredist/beast_http/shared_mutex.h
+/tmp/apns_dist4/include/hiredist/beast_http/http_transport.h
+/tmp/apns_dist4/include/hiredist/beast_http/boost_http_client.h
+/tmp/apns_dist4/include/hiredist/beast_http/apns_client.h
+/tmp/apns_dist4/include/hiredist/beast_http/apns_jwt.h
