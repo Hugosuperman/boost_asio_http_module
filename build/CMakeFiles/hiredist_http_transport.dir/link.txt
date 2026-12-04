@@ -1,2 +1,0 @@
-/usr/bin/ar qc libhiredist_http_transport.a CMakeFiles/hiredist_http_transport.dir/src/http_transport.cpp.o
-/usr/bin/ranlib libhiredist_http_transport.a

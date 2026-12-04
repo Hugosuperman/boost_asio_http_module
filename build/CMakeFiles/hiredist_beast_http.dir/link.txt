@@ -1,2 +1,0 @@
-/usr/bin/ar qc libhiredist_beast_http.a CMakeFiles/hiredist_beast_http.dir/src/boost_http_client.cpp.o
-/usr/bin/ranlib libhiredist_beast_http.a

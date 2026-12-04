@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/Users/kl-im/Documents/hugo/code/hiredist-cluster/boost_asio_http_module/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

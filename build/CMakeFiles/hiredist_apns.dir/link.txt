@@ -1,2 +1,0 @@
-/usr/bin/ar qc libhiredist_apns.a CMakeFiles/hiredist_apns.dir/src/apns_client.cpp.o
-/usr/bin/ranlib libhiredist_apns.a
